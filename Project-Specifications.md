@@ -1,1 +1,7 @@
-To be Added
+**Tech Stack**
+
+Frontend:
+
+Backend: NodeJS/ExpressJS
+
+Database: Firebase
