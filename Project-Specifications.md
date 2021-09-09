@@ -26,7 +26,6 @@ These are the modules required to build the project:
 - Mounting Screws, Nuts and Spacer
 - 3-in 9-out Wire Connector
 ```
-Product modules 
 
 ## Team Project Management Methodology
 We used both Agile and Kanban Framework for our project management as it provides high flexibility to the features of the project, and this also allows us to have high-quality assurance knowing that the project is being constantly updated in each sprint.
