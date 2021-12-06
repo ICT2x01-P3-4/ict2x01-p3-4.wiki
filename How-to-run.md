@@ -1,5 +1,3 @@
-## How to run
-
 ### Prerequisite
 
 Please ensure you have the following installed before cloning and running this repository.  
